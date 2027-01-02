@@ -1,0 +1,7 @@
+/sub/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+  X-Content-Type-Options: nosniff
+  profile-update-interval: 1
+  profile-title: base64:VjJDb2xsZWN0b3I=
+  profile-web-page-url: https://v2collector.ramin0057.workers.dev/

@@ -1,0 +1,207 @@
+{
+  "definition": "working (real test) + exit IP seen through the tunnel is residential (ip-api: mobile, or neither hosting nor proxy) + never datacenter and never abuse/proxy-flagged (advisory DNSBL listings do not dirty)",
+  "generated_at": "2027-01-02T19:15:52Z",
+  "ips": [
+    {
+      "exit_ip": "38.244.25.89",
+      "country": "US",
+      "isp": "Cogent Communications",
+      "org": "NetLab",
+      "asn": "AS174 Cogent Communications, LLC",
+      "mobile": false,
+      "latency_ms": 185,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 1,
+      "ai_ok": true,
+      "asn_country": "US"
+    },
+    {
+      "exit_ip": "38.45.66.187",
+      "country": "US",
+      "isp": "Cogent Communications",
+      "org": "Little Creek Solutions",
+      "asn": "AS174 Cogent Communications, LLC",
+      "mobile": false,
+      "latency_ms": 378,
+      "protocols": [
+        "vmess"
+      ],
+      "configs": 1,
+      "ai_ok": true,
+      "asn_country": "US"
+    },
+    {
+      "exit_ip": "192.88.181.132",
+      "country": "NL",
+      "isp": "Pipe Networks LLC",
+      "asn": "AS49592 Pipe Networks GmbH",
+      "mobile": false,
+      "latency_ms": 470,
+      "protocols": [
+        "ss"
+      ],
+      "configs": 1,
+      "ai_ok": false,
+      "asn_country": "AT",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "192.88.181.107",
+      "country": "NL",
+      "isp": "Pipe Networks LLC",
+      "asn": "AS49592 Pipe Networks GmbH",
+      "mobile": false,
+      "latency_ms": 608,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 1,
+      "ai_ok": false,
+      "asn_country": "AT",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "192.88.181.131",
+      "country": "NL",
+      "isp": "Pipe Networks LLC",
+      "asn": "AS49592 Pipe Networks GmbH",
+      "mobile": false,
+      "latency_ms": 608,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 1,
+      "ai_ok": false,
+      "asn_country": "AT",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "209.9.201.184",
+      "country": "HK",
+      "isp": "Netvigator",
+      "org": "HKT",
+      "asn": "AS4760 HKT Limited",
+      "mobile": false,
+      "latency_ms": 633,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 1,
+      "ai_ok": true,
+      "asn_country": "HK"
+    },
+    {
+      "exit_ip": "194.77.69.247",
+      "country": "DE",
+      "isp": "GTT",
+      "asn": "AS60982 X-ZONE IT SRL",
+      "mobile": false,
+      "latency_ms": 653,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 1,
+      "ai_ok": true,
+      "asn_country": "RO",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "157.228.69.154",
+      "country": "ES",
+      "isp": "Edge Core FZE",
+      "org": "Edge Core FZE",
+      "asn": "AS219359 Edge Core FZE",
+      "mobile": false,
+      "latency_ms": 656,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 2,
+      "ai_ok": true,
+      "asn_country": "AE",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "153.80.240.204",
+      "country": "NL",
+      "isp": "Global Connectivity Solutions LLP",
+      "org": "Global Connectivity Solutions LLP",
+      "asn": "AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP",
+      "mobile": false,
+      "latency_ms": 660,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 2,
+      "ai_ok": false,
+      "asn_country": "GB",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "194.113.235.39",
+      "country": "FR",
+      "isp": "Global Connectivity Solutions LLP",
+      "org": "Global Connectivity Solutions LLP",
+      "asn": "AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP",
+      "mobile": false,
+      "latency_ms": 725,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 2,
+      "ai_ok": false,
+      "asn_country": "GB",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "139.190.124.17",
+      "country": "ID",
+      "isp": "BIZNETGIO",
+      "org": "PT Biznet Gio Nusantara",
+      "asn": "AS133800 PT Biznet Gio Nusantara",
+      "mobile": false,
+      "latency_ms": 801,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 1,
+      "ai_ok": true,
+      "asn_country": "ID"
+    },
+    {
+      "exit_ip": "81.90.29.153",
+      "country": "NL",
+      "isp": "Global Connectivity Solutions LLP",
+      "org": "Global Connectivity Solutions LLP",
+      "asn": "AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP",
+      "mobile": false,
+      "latency_ms": 825,
+      "protocols": [
+        "vless"
+      ],
+      "configs": 1,
+      "ai_ok": true,
+      "asn_country": "GB",
+      "asn_country_mismatch": true
+    },
+    {
+      "exit_ip": "2.59.163.240",
+      "country": "PL",
+      "isp": "Global Connectivity Solutions LLP",
+      "org": "Global Connectivity Solutions LLP",
+      "asn": "AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP",
+      "mobile": false,
+      "latency_ms": 2555,
+      "protocols": [
+        "hysteria2"
+      ],
+      "configs": 1,
+      "ai_ok": false,
+      "asn_country": "GB",
+      "asn_country_mismatch": true
+    }
+  ],
+  "note": "Classification comes from public databases and checks run from GitHub Actions servers outside Iran; results inside Iran may differ."
+}

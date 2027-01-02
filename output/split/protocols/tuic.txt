@@ -1,0 +1,10 @@
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.124.153:33556?alpn=h3&congestion_control=cubic&sni=quick2.634570.xyz&sub_tag=B004-260618&udp=true&udp_relay_mode=native#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20tuic%20%7C%20401ms
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20tuic%20%7C%20397ms
+tuic://19c80ce9-0935-41b9-b077-277621316a87:19c80ce9-0935-41b9-b077-277621316a87@45.76.33.120:41086?congestion_control=cubic&alpn=h3&sni=hidd2.afsharidempire.uk&udp_relay_mode=native#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20tuic
+tuic://19c80ce9-0935-41b9-b077-277621316a87:19c80ce9-0935-41b9-b077-277621316a87@45.76.33.120:41087?congestion_control=cubic&alpn=h3&sni=hidd2.sassanidempire.com&udp_relay_mode=native#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20tuic
+tuic://19c80ce9-0935-41b9-b077-277621316a87:19c80ce9-0935-41b9-b077-277621316a87@hidd2.afsharidempire.uk:41086?sni=hidd2.afsharidempire.uk&alpn=h3&congestion_control=cubic#%F0%9F%8C%90%20XX%20%7C%20tuic
+tuic://19c80ce9-0935-41b9-b077-277621316a87:19c80ce9-0935-41b9-b077-277621316a87@hidd2.parthianempire.org:41088?sni=hidd2.parthianempire.org&alpn=h3&congestion_control=cubic#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20tuic
+tuic://19c80ce9-0935-41b9-b077-277621316a87:19c80ce9-0935-41b9-b077-277621316a87@hidd2.sassanidempire.com:41087?sni=hidd2.sassanidempire.com&alpn=h3&congestion_control=cubic#%F0%9F%8C%90%20XX%20%7C%20tuic
+tuic://6b389472-9094-4c8a-a780-3d371b2eade5:6b389472-9094-4c8a-a780-3d371b2eade5@hyshdfy8312.makingirangreatagain.com:35403?congestion_control=cubic&udp_relay_mode=native&sni=hyshdfy8312.makingirangreatagain.com&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20tuic
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?alpn=h3&congestion_control=cubic&sni=quick2.634570.xyz&sub_tag=M003-260806&udp=true&udp_relay_mode=native#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20tuic%20%7C%20446ms
+tuic://uuid:pw@t.example:443?congestion_control=bbr&alpn=h3#%F0%9F%8C%90%20XX%20%7C%20tuic

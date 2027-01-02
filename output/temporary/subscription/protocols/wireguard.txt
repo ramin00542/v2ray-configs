@@ -1,0 +1,1 @@
+wireguard://EGBBz+BQnmM3+gD6y7uGlwGeLe%2F6wn6AS6ZxNrCBAGc=@162.159.192.5:942?address=172.16.0.2%2F32&keepalive=5&mtu=1280&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&reserved=126%2C97%2C13#REALITY%20%7C%20%40PulseConfigs%20%7C%208cc972

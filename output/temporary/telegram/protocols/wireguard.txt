@@ -1,0 +1,1 @@
+wireguard://SKmdcmD%2F9QFo9tl04MOtFjpyfJ60WwjL89yynNiDb2c%3D@162.159.195.9:2408?address=172.16.0.2%2F32&presharedkey=&reserved=47%2C8%2C224&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&dns=&mtu=1280#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29

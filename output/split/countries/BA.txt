@@ -1,0 +1,6 @@
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@185.164.35.9:989#%F0%9F%87%A7%F0%9F%87%A6%20BA%20%7C%20ss
+ss://YWVzLTI1Ni1nY206a0Q5dmtqbkU2ZHNVendRZnZLa1BrUUFk@185.99.3.108:37588#%F0%9F%87%A7%F0%9F%87%A6%20BA%20%7C%20ss
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRNUNFaWViU3VTbDJxRmtmRTR6dEcy@45.8.147.80:5741#%F0%9F%87%A7%F0%9F%87%A6%20BA%20%7C%20ss
+vless://43488128-319e-f480-64ea-0acdc712e2a8@185.164.35.37:443?type=tcp&security=reality&sni=&pbk=wPDTWjK4PYbOlruZOvX64vVS9tkOPSM6X4Ymg-FzvxY&sid=ad9cf8818428d847#%F0%9F%87%A7%F0%9F%87%A6%20BA%20%7C%20vless
+vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@185.99.2.175:443?host=8nj2r.2k8t.f88.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560&security=tls&sni=8nj2r.2k8t.f88.hh.vavava.kdns.fr&type=ws#%F0%9F%87%A7%F0%9F%87%A6%20BA%20%7C%20vless
+vless://ea773469-7fe9-42fb-9373-a4587bcd29ed@45.8.147.155:443?flow=xtls-rprx-vision&security=reality&sni=www.asus.com&fp=firefox&pbk=jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA&sid=66b0cc1f14a27ff9#%F0%9F%87%A7%F0%9F%87%A6%20BA%20%7C%20vless%20%7C%201795ms

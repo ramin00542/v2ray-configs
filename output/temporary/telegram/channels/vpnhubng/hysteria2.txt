@@ -1,0 +1,1 @@
+hysteria2://17nl969zx1vtc9hg@irr.cityboof.ir:4443?security=tls&obfs=salamander&alpn=h3&obfs-password=95654e90875467f6b9074abe0b31ec0e&insecure=0&sni=irr.cityboof.ir#%F0%9F%92%A6%20%40VPNHUBNG%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85

@@ -1,0 +1,13 @@
+{
+  "ai_probes": [
+    "chatgpt",
+    "openai_api",
+    "claude",
+    "gemini"
+  ],
+  "configs": 0,
+  "definition": "working + exit IP residential by ip-api AND not in the public datacenter/VPN range lists + no DNSBL listing (all zones checked) + every AI probe ok + last 3 tests passed and at least 90% of recent tests passed + proxycheck.io: type Residential/Wireless, no VPN/proxy flag, no attack history, risk \u003c= 33",
+  "exit_ips": 0,
+  "generated_at": "2027-01-02T19:15:52Z",
+  "note": "The hardest tier. Checks run from GitHub Actions servers outside Iran with anonymous requests; no site can be guaranteed to accept an IP."
+}

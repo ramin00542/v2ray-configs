@@ -1,0 +1,1 @@
+vless://a51f9538-ba26-4570-aa9b-7a816123f4e0@germany2.emergency-service.org:443?path=%2F&security=tls&encryption=none&insecure=0&host=germany2.emergency-service.org&fp=chrome&type=ws&allowInsecure=0&sni=germany2.emergency-service.org#tel:%40proxtdotnet

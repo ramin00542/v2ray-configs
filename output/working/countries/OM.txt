@@ -1,0 +1,1 @@
+vless://7580c96e-6597-431b-97ae-6fd9e165c2c4@38.54.116.85:443?security=reality&sni=www.ubuntu.com&fp=chrome&pbk=MwvejApw98risDNwqhXXIR9_REWhoHaAVv9RoLr5s2w&sid=352359a4d52e0dd0&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%B4%F0%9F%87%B2%20OM%20%7C%20vless%20%7C%201234ms

@@ -1,0 +1,1 @@
+trojan://RLjzvEoGuP@94.182.155.11:8080?security=none&type=tcp&headerType=none#https://t.me/ConfigX2ray

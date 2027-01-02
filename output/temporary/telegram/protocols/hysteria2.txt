@@ -1,0 +1,2 @@
+hysteria2://17nl969zx1vtc9hg@irr.cityboof.ir:4443?security=tls&obfs=salamander&alpn=h3&obfs-password=95654e90875467f6b9074abe0b31ec0e&insecure=0&sni=irr.cityboof.ir#%F0%9F%92%A6%20%40VPNHUBNG%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85
+hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram%40vpnjey&insecure=0&sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
